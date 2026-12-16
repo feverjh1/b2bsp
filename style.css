@@ -509,7 +509,7 @@ h2 {
 /* ---------- 문의 ---------- */
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 22px;
   margin-top: 44px;
 }
@@ -540,6 +540,152 @@ h2 {
 
 .contact-item a { text-decoration: none; }
 .contact-item a:hover { text-decoration: underline; }
+
+/* ---------- 30분 무료 진단 · FAQ ---------- */
+.diag-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin: 46px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.diag-step {
+  position: relative;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--navy);
+  border-radius: var(--radius);
+  padding: 28px 26px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+}
+
+.diag-step .diagno {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  color: var(--navy-3);
+  margin-bottom: 14px;
+}
+
+.diag-step .diagno i {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--gold);
+  font-style: normal;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+}
+
+.diag-step h3 {
+  margin: 0 0 12px;
+  font-size: 19px;
+  line-height: 1.4;
+  color: var(--navy);
+}
+
+.diag-step .diag-tag {
+  align-self: flex-start;
+  background: var(--soft-blue);
+  color: var(--navy-2);
+  border-radius: 999px;
+  padding: 5px 13px;
+  font-size: 13.5px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.diag-step p {
+  margin: 0;
+  color: #46587a;
+  font-size: 15.3px;
+}
+
+.faq-head {
+  margin-top: 78px;
+  text-align: center;
+}
+
+.faq-list {
+  max-width: 860px;
+  margin: 34px auto 0;
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 24px;
+  font-weight: 700;
+  font-size: 16.5px;
+  line-height: 1.5;
+  color: var(--navy);
+}
+
+.faq-item summary::-webkit-details-marker { display: none; }
+
+.faq-item summary::after {
+  content: "+";
+  margin-left: auto;
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--soft-blue);
+  color: var(--navy-2);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  text-align: center;
+}
+
+.faq-item[open] summary::after { content: "−"; }
+
+.faq-item .faq-q {
+  flex: 0 0 auto;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+
+.faq-a {
+  padding: 0 24px 22px 62px;
+}
+
+.faq-a p {
+  margin: 0;
+  color: #46587a;
+  font-size: 15.5px;
+}
 
 /* ---------- 서브페이지 머리글 ---------- */
 .pagehead {
@@ -883,6 +1029,7 @@ footer a:hover { color: #fff; text-decoration: underline; }
   .contact-grid { grid-template-columns: 1fr; }
   .modules { grid-template-columns: 1fr; }
   .cases { grid-template-columns: 1fr; }
+  .diag-steps { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 720px) {
@@ -920,4 +1067,8 @@ footer a:hover { color: #fff; text-decoration: underline; }
   .cta-band .container { display: block; }
   .cta-band .btn { margin-top: 22px; }
   .pagehead .container { padding-top: 52px; padding-bottom: 46px; }
+  .diag-step { padding: 24px 22px; }
+  .faq-head { margin-top: 58px; }
+  .faq-item summary { padding: 17px 18px; gap: 10px; font-size: 15.5px; }
+  .faq-a { padding: 0 18px 18px 54px; }
 }
