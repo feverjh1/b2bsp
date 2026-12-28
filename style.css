@@ -389,6 +389,107 @@ h2 {
   background: var(--gold);
 }
 
+/* ---------- 유튜브 매출성장연구소 배너 ---------- */
+.yt-section {
+  padding: 72px 0 0;
+  background: var(--white);
+}
+
+.yt-banner {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 26px;
+  padding: 34px 40px;
+  border-radius: 18px;
+  background: linear-gradient(115deg, #0f2342 0%, #1a3557 58%, #24456f 100%);
+  border: 1px solid rgba(232, 183, 58, .38);
+  box-shadow: var(--shadow-lg);
+  color: #fff;
+  text-decoration: none;
+  overflow: hidden;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.yt-banner::after {
+  content: "";
+  position: absolute;
+  right: -90px;
+  top: -110px;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(232, 183, 58, .22), transparent 62%);
+  pointer-events: none;
+}
+
+.yt-banner > * { position: relative; z-index: 1; }
+
+.yt-banner:hover { transform: translateY(-3px); box-shadow: 0 22px 50px rgba(15, 35, 66, .22); }
+.yt-banner:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+.yt-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .1);
+  border: 1px solid rgba(255, 255, 255, .22);
+  flex: 0 0 auto;
+}
+
+.yt-play svg { width: 36px; height: 26px; display: block; }
+
+.yt-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.yt-kicker {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+
+.yt-title {
+  font-size: clamp(20px, 2.3vw, 27px);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  color: #fff;
+}
+
+.yt-desc {
+  margin-top: 6px;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: #c6d5ea;
+}
+
+.yt-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 26px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #24190a;
+  font-size: 16px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 12px 28px rgba(232, 183, 58, .28);
+  transition: background .16s ease;
+}
+
+.yt-banner:hover .yt-cta { background: #f0c455; }
+
 /* ---------- 서비스 카드 3열 ---------- */
 .cards {
   display: grid;
@@ -509,7 +610,7 @@ h2 {
 /* ---------- 문의 ---------- */
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 22px;
   margin-top: 44px;
 }
@@ -1071,4 +1172,20 @@ footer a:hover { color: #fff; text-decoration: underline; }
   .faq-head { margin-top: 58px; }
   .faq-item summary { padding: 17px 18px; gap: 10px; font-size: 15.5px; }
   .faq-a { padding: 0 18px 18px 54px; }
+  .yt-section { padding: 46px 0 0; }
+  .yt-banner {
+    grid-template-columns: auto 1fr;
+    gap: 16px 14px;
+    padding: 24px 20px;
+    border-radius: 16px;
+  }
+  .yt-play { width: 52px; height: 52px; border-radius: 14px; }
+  .yt-play svg { width: 30px; height: 22px; }
+  .yt-desc { font-size: 14.5px; }
+  .yt-cta {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 13px 20px;
+    font-size: 15.5px;
+  }
 }
