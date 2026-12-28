@@ -1192,7 +1192,6 @@ footer a:hover { color: #fff; text-decoration: underline; }
     font-size: 15.5px;
   }
   /* 모바일 하단 고정 신청 바 (720px 이하에서만 표시) */
-  body { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
   footer { padding-bottom: calc(38px + 84px + env(safe-area-inset-bottom)); }
   .mobile-cta {
     display: block;
