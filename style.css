@@ -1253,6 +1253,21 @@ h2 {
   margin-right: 6px;
 }
 
+/* 서비스 가격 VAT 별도 표기 */
+.vat {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.step .meta .vat {
+  display: inline-block;
+  vertical-align: 1px;
+  margin-left: -2px;
+}
+
 .step ul {
   margin: 0;
   padding: 0;
@@ -1308,6 +1323,7 @@ h2 {
 
 .compare tbody th { color: var(--navy); font-weight: 700; width: 150px; }
 .compare td { color: #3f5170; }
+.compare .vat { margin-left: 2px; }
 
 /* ---------- 커리큘럼 ---------- */
 .modules {
