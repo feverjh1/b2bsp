@@ -69,18 +69,18 @@ a { color: var(--navy-2); }
 .brand {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
   text-decoration: none;
   color: var(--navy);
   font-weight: 800;
   letter-spacing: .06em;
-  font-size: 15px;
+  font-size: 17.5px;
 }
 
 .brand .mark {
-  width: 26px;
-  height: 26px;
-  border-radius: 8px;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
   background: linear-gradient(140deg, var(--navy) 0%, var(--navy-3) 100%);
   position: relative;
   flex: 0 0 auto;
@@ -89,7 +89,7 @@ a { color: var(--navy-2); }
 .brand .mark::after {
   content: "";
   position: absolute;
-  inset: 8px 7px auto 7px;
+  inset: 9px 8px auto 8px;
   height: 3px;
   border-radius: 2px;
   background: var(--gold);
@@ -174,10 +174,11 @@ a { color: var(--navy-2); }
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 8px 10px;
+  gap: 8px 12px;
   margin: 0 0 18px;
-  font-size: clamp(14.5px, 1.4vw, 17px);
+  font-size: clamp(18px, 1.55vw, 22px);
   font-weight: 700;
+  line-height: 1.35;
   letter-spacing: .02em;
   color: #d8e4f6;
   word-break: keep-all;
@@ -185,7 +186,7 @@ a { color: var(--navy-2); }
 
 .hero-brand::before {
   content: "";
-  width: 28px;
+  width: 32px;
   height: 2px;
   border-radius: 2px;
   background: var(--gold);
@@ -196,7 +197,7 @@ a { color: var(--navy-2); }
 .hero-brand .sep { color: var(--gold); font-weight: 800; }
 .hero-brand .en {
   color: var(--gold);
-  font-size: .82em;
+  font-size: .86em;
   font-weight: 800;
   letter-spacing: .14em;
 }
@@ -1444,7 +1445,9 @@ footer a:hover { color: #fff; text-decoration: underline; }
     padding-top: 9px;
     padding-bottom: 9px;
   }
-  .brand { font-size: 13.5px; align-self: flex-start; }
+  .brand { font-size: 15.5px; gap: 10px; align-self: flex-start; }
+  .brand .mark { width: 28px; height: 28px; border-radius: 8px; }
+  .brand .mark::after { inset: 8px 7px auto 7px; }
   .nav {
     flex-wrap: nowrap;
     width: 100%;
@@ -1462,7 +1465,15 @@ footer a:hover { color: #fff; text-decoration: underline; }
     background: linear-gradient(100deg, rgba(9, 22, 44, .95) 0%, rgba(11, 30, 58, .88) 60%, rgba(15, 35, 66, .62) 100%);
   }
   .hero .container { padding-top: 44px; padding-bottom: 48px; }
-  .hero-brand { margin-bottom: 14px; font-size: 14px; }
+  /* 히어로 브랜드: 1줄 '매출성장연구소' + 2줄 'B2B SALES PARTNER' 로 키워 강조 */
+  .hero-brand { margin-bottom: 16px; font-size: 17px; gap: 4px 10px; }
+  .hero-brand .sep { display: none; }
+  .hero-brand .en {
+    flex-basis: 100%;
+    padding-left: 42px;
+    font-size: clamp(17.5px, 4.7vw, 19px);
+    letter-spacing: .13em;
+  }
   .hero h1 { font-size: clamp(30px, 8.4vw, 38px); }
   .hero .desc { margin-top: 14px; font-size: 15.5px; }
   /* 모바일 히어로 버튼: 주요 버튼 아래 보조 버튼 2개를 한 줄 2열로 */
